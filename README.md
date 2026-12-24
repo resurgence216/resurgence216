@@ -16,6 +16,7 @@
 | --- | --- | --- |
 | [DataLens](https://github.com/resurgence216/datalens-dashboard) | 清洗和筛选如何改变经营指标？ | Streamlit 看板、清洗前后对照、原型源码和测试 |
 | [Data Analyzer Pro](https://github.com/resurgence216/data-analyzer-pro) | 怎样从表格生成报告，并发现账面金额的差异？ | 500 行模拟明细、HTML 和 PDF 报告生成流程，另附独立复算方法 |
+| [GAICS 学生端](https://github.com/resurgence216/gaics-showcase) | AI 引用的材料换版了，怎样避免指向错误的原文？ | 两人协作的教育原型，展示我负责的学生端流程、记忆授权和验证案例 |
 | [Kronos 接入记录](https://github.com/resurgence216/Kronos-Project) | 如何给已有时序模型准备数据、划分历史和预测区间？ | 模拟 K 线、接口封装和本地部署笔记，模型来自 [Kronos 上游项目](https://github.com/shiyu-coder/Kronos) |
 
 ## 我的工作方式
